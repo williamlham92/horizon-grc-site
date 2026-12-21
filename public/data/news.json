@@ -1,0 +1,67 @@
+{
+  "feed_title": "Privacy & Regulatory Updates",
+  "last_updated": "2026-12-20",
+  "update_cadence": "weekly",
+  "items": [
+    {
+      "id": "state-privacy-resolutions-gpc-cookies-2026-12",
+      "date": "2026-12-17",
+      "category": "Enforcement",
+      "headline": "State Regulators Impose $7.3M+ Across Four Opt-Out & Cookie Enforcement Actions",
+      "summary": "CalPrivacy, the California AG, and the Minnesota AG resolved four actions—including Minnesota's first MCDPA settlement—targeting websites that failed to honor Global Privacy Control signals or misrepresented cookie sharing.",
+      "source_name": "Paul Hastings LLP",
+      "source_url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics",
+      "verified": true
+    },
+    {
+      "id": "calprivacy-data-broker-drop-orders-2026-12",
+      "date": "2026-12-15",
+      "category": "California/CPPA",
+      "headline": "CalPrivacy Orders Unregistered Data Broker Out of California & Fines Second $92.4K",
+      "summary": "CalPrivacy issued Delete Act enforcement orders against AmeriList and Spectrum Mailing Lists, enforcing DROP deletion-platform compliance and confirming prior-year registration fines keep accruing.",
+      "source_name": "CalPrivacy",
+      "source_url": "https://privacy.ca.gov/2026/12/calprivacy-continues-trend-of-strong-enforcement-against-data-brokers/",
+      "verified": true
+    },
+    {
+      "id": "bipartisan-gpc-privacy-sweep-2026-12",
+      "date": "2026-12-10",
+      "category": "US State",
+      "headline": "CalPrivacy & Eight State AGs Launch Bipartisan Opt-Out Signal Enforcement Sweep",
+      "summary": "Regulators across CA, CT, DE, MD, MN, NJ, NH, and OR are sweeping websites for Global Privacy Control noncompliance ahead of California's Jan. 1, 2027 browser opt-out law.",
+      "source_name": "CalPrivacy",
+      "source_url": "https://privacy.ca.gov/2026/12/calprivacy-nationwide-partners-announce-bipartisan-privacy-sweep-opt-out-preference-signals/",
+      "verified": true
+    },
+    {
+      "id": "edpb-2027-automated-recruitment-sweep-2026-12",
+      "date": "2026-12-02",
+      "category": "EU/GDPR",
+      "headline": "EDPB Targets Automated Decision-Making in Recruitment for 2027 Enforcement",
+      "summary": "European data protection authorities announced their 2027 coordinated enforcement action will scrutinize automated candidate screening and access rights under GDPR Article 22.",
+      "source_name": "Steptoe",
+      "source_url": "https://www.steptoe.com/en/news-publications/steptechtoe-blog/automated-decision-making-in-recruitment-under-scrutiny.html",
+      "verified": true
+    },
+    {
+      "id": "german-dpas-ai-bridge-gdpr-ai-act-2026-11",
+      "date": "2026-11-19",
+      "category": "EU AI Act",
+      "headline": "German Regulators Publish 'AI-Bridge' Blueprint on GDPR & EU AI Act Interplay",
+      "summary": "Hamburg and Schleswig-Holstein DPAs outlined five bridges showing how organizations can coordinate GDPR DPIAs, legitimate interests, and Article 22 safeguards with EU AI Act obligations.",
+      "source_name": "Freshfields",
+      "source_url": "https://www.freshfields.com/en/our-thinking/blogs/technology-quotient/building-the-ai-bridge-german-regulators-offer-an-early-view-on-theinterplay-102oewm",
+      "verified": true
+    },
+    {
+      "id": "edpb-final-legitimate-interests-guidelines-2026-11",
+      "date": "2026-11-10",
+      "category": "Guidance",
+      "headline": "EDPB Adopts Final Guidelines 2.0 on Legitimate Interests Under GDPR",
+      "summary": "The final Article 6(1)(f) guidelines clarify the three-step balancing test for marketing, fraud prevention, intra-group CRM transfers, and cross-site behavioral tracking.",
+      "source_name": "Ashurst / Perkins Coie",
+      "source_url": "https://www.ashurstperkinscoie.com/en/insights/data-bytes-71-your-emea-data-privacy-update-for-december-2026/",
+      "verified": true
+    }
+  ]
+}

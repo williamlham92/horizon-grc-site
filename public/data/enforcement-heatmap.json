@@ -1,0 +1,1683 @@
+{
+  "title": "Privacy, FTC & AI Litigation Themes Heatmap",
+  "last_updated": "2026-12-20",
+  "methodology": "This is Horizon GRC\u2019s qualitative 2026 risk and enforcement activity tracker, based on public regulatory actions and dockets. Tiers are not fabricated case counts, filing censuses, or fine totals. Elevated: active multi-regulator sweeps, recent major settlements or injunctions, or a rapid surge in class-action filings over the past 6\u201312 months; immediate compliance verification recommended. High: sustained regulatory enforcement, finalized rules or statutory effective dates now in force, and recurring public investigations or litigation across the sector. Active: ongoing rulemaking, targeted regulatory inquiries, published supervisory guidance, or early-stage litigation establishing enforcement expectations. Emerging: newly enacted statutes not yet effective, draft guidance, or early regulatory signaling to monitor on the 12\u201324 month horizon. When both a domicile and an industry are selected, the matrix shows the lower of the two qualitative tiers so the intersection is not overstated. Named matters are cited as public context. Pending complaints are allegations, not findings.",
+  "disclaimer": "General information for advisory planning, not legal advice. Confirm current duties with counsel before changing a program.",
+  "tiers": [
+    {
+      "id": "emerging",
+      "label": "Emerging",
+      "rank": 1
+    },
+    {
+      "id": "active",
+      "label": "Active",
+      "rank": 2
+    },
+    {
+      "id": "high",
+      "label": "High",
+      "rank": 3
+    },
+    {
+      "id": "elevated",
+      "label": "Elevated",
+      "rank": 4
+    }
+  ],
+  "categories": [
+    {
+      "id": "all",
+      "label": "All themes"
+    },
+    {
+      "id": "privacy-adtech",
+      "label": "Privacy & AdTech"
+    },
+    {
+      "id": "ftc-consumer",
+      "label": "FTC & consumer protection"
+    },
+    {
+      "id": "ai-adm",
+      "label": "AI & automated decisions"
+    }
+  ],
+  "domiciles": [
+    {
+      "id": "all",
+      "label": "All domiciles"
+    },
+    {
+      "id": "us-federal",
+      "label": "US Federal / FTC"
+    },
+    {
+      "id": "california",
+      "label": "California / CalPrivacy"
+    },
+    {
+      "id": "multistate",
+      "label": "US Multi-State AGs"
+    },
+    {
+      "id": "illinois",
+      "label": "Illinois / Biometrics"
+    },
+    {
+      "id": "eu",
+      "label": "EU / GDPR & AI Act"
+    },
+    {
+      "id": "uk",
+      "label": "UK / ICO"
+    }
+  ],
+  "industries": [
+    {
+      "id": "all",
+      "label": "All industries"
+    },
+    {
+      "id": "healthcare",
+      "label": "Healthcare & Life Sciences"
+    },
+    {
+      "id": "retail",
+      "label": "Retail & E-Commerce"
+    },
+    {
+      "id": "financial",
+      "label": "Financial Services & FinTech"
+    },
+    {
+      "id": "adtech",
+      "label": "AdTech & Media"
+    },
+    {
+      "id": "saas",
+      "label": "SaaS & AI Platforms"
+    },
+    {
+      "id": "mobility",
+      "label": "Mobility & Automotive"
+    },
+    {
+      "id": "education",
+      "label": "Education & EdTech"
+    },
+    {
+      "id": "telecom",
+      "label": "Telecom & Utilities"
+    }
+  ],
+  "themes": [
+    {
+      "id": "tracking-pixels",
+      "label": "Tracking pixels, CIPA & VPPA",
+      "short": "Pixels & wiretap claims",
+      "category": "privacy-adtech",
+      "statutes": [
+        "California Invasion of Privacy Act (CIPA)",
+        "Video Privacy Protection Act (VPPA)",
+        "FTC Act Section 5",
+        "CCPA / CPRA sharing rules",
+        "GDPR and ePrivacy / PECR cookie rules"
+      ],
+      "regulators": [
+        "Plaintiffs\u2019 bar",
+        "FTC",
+        "California AG",
+        "State AGs",
+        "EU DPAs",
+        "ICO"
+      ],
+      "service": {
+        "href": "/services/privacy-technology/",
+        "label": "Privacy Technology Enablement"
+      },
+      "domiciles": {
+        "us-federal": {
+          "tier": "high",
+          "why": "Federal consumer-protection and video-privacy theories continue to treat undisclosed pixels as a sharing and deception issue, especially where health or viewing data is involved.",
+          "context": "In July 2026 the FTC, California, and Utah sued Hims & Hers, alleging the company shared consumers\u2019 health information with advertising platforms through pixels and customer-list uploads despite privacy promises. The complaint is pending; the allegations have not been adjudicated.",
+          "sources": [
+            {
+              "name": "Utah Department of Commerce, July 29, 2026",
+              "url": "https://commerce.utah.gov/2026/07/29/utah-sues-hims-hers-for-charging-consumers-without-consent-and-sharing-their-private-health-data/"
+            },
+            {
+              "name": "FTC first amended complaint, Hims & Hers",
+              "url": "https://search.ftc.gov/system/files/ftc_gov/pdf/x260029himsamendedcomplaint.pdf"
+            }
+          ]
+        },
+        "california": {
+          "tier": "elevated",
+          "why": "California remains the center of pixel litigation because CIPA is being applied to website tracking, and CCPA sharing rules sit alongside those private claims.",
+          "context": "Public reporting in 2026 continues to describe CIPA claims that treat pixels as pen-register or trap-and-trace devices, and California regulators have separately tested whether cookie tools actually stop sharing after an opt-out.",
+          "sources": [
+            {
+              "name": "Reuters, April 13, 2026",
+              "url": "https://www.reuters.com/legal/legalindustry/your-website-is-satisfying-target-what-you-need-know-about-pixel-tracking--pracin-2026-04-13/"
+            },
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        },
+        "multistate": {
+          "tier": "high",
+          "why": "State attorneys general are testing whether advertising cookies and pixels match privacy notices and honor opt-out requests.",
+          "context": "Between late October and mid-November 2026, CalPrivacy, the California AG, and the Minnesota AG resolved four actions involving GPC, cookie sharing, and privacy disclosures. Those matters are public enforcement context for pixel and cookie programs, not a pixel-case census.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        },
+        "illinois": {
+          "tier": "active",
+          "why": "Illinois exposure is more often framed through consumer-fraud, biometric, and health-privacy theories than through a CIPA analogue, but pixel deployments still create discovery and vendor-contract risk.",
+          "context": "Illinois organizations that embed advertising pixels on consumer sites should treat tag inventories, consent, and vendor terms as live compliance work even where the headline statute is not CIPA.",
+          "sources": [
+            {
+              "name": "Reuters, April 13, 2026",
+              "url": "https://www.reuters.com/legal/legalindustry/your-website-is-satisfying-target-what-you-need-know-about-pixel-tracking--pracin-2026-04-13/"
+            }
+          ]
+        },
+        "eu": {
+          "tier": "active",
+          "why": "EU tracking remains a GDPR transparency, lawful-basis, and ePrivacy consent issue, including cross-site behavioral advertising.",
+          "context": "The EDPB\u2019s November 2026 legitimate-interests guidelines address marketing, fraud prevention, and cross-site behavioral tracking. That guidance is a current public marker for pixel and cookie programs in the EU.",
+          "sources": [
+            {
+              "name": "Ashurst / Perkins Coie, December 2026",
+              "url": "https://www.ashurstperkinscoie.com/en/insights/data-bytes-71-your-emea-data-privacy-update-for-december-2026/"
+            }
+          ]
+        },
+        "uk": {
+          "tier": "active",
+          "why": "UK cookie and similar-technology rules under PECR, together with UK GDPR, keep advertising pixels on the ICO\u2019s privacy agenda.",
+          "context": "The ICO\u2019s 2026 children\u2019s and AI work sits alongside PECR cookie duties. Organizations serving UK users should be able to show what tags fire, on what basis, and how consent or another PECR exception applies.",
+          "sources": [
+            {
+              "name": "ICO Children\u2019s code strategy update, August 2026",
+              "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/children-s-code-strategy-progress-update-august-2026/"
+            }
+          ]
+        }
+      },
+      "industries": {
+        "healthcare": {
+          "tier": "elevated",
+          "why": "Health and telehealth sites are a focal point because pixels can transmit appointment, condition, or treatment signals to advertising platforms.",
+          "context": "The July 2026 Hims & Hers complaint alleges sharing of health-related events and customer lists with ad platforms. Courts have also allowed some medical-website pixel claims to proceed. These are public allegations and litigation themes, not a count of cases.",
+          "sources": [
+            {
+              "name": "Utah Department of Commerce, July 29, 2026",
+              "url": "https://commerce.utah.gov/2026/07/29/utah-sues-hims-hers-for-charging-consumers-without-consent-and-sharing-their-private-health-data/"
+            },
+            {
+              "name": "FTC first amended complaint, Hims & Hers",
+              "url": "https://search.ftc.gov/system/files/ftc_gov/pdf/x260029himsamendedcomplaint.pdf"
+            }
+          ]
+        },
+        "retail": {
+          "tier": "high",
+          "why": "Retail and e-commerce sites commonly deploy conversion pixels, which creates both wiretap-style claims and state opt-out testing.",
+          "context": "Retail programs should assume regulators and plaintiffs will compare the live tag inventory with the privacy notice, cookie banner, and GPC handling.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            },
+            {
+              "name": "Reuters, April 13, 2026",
+              "url": "https://www.reuters.com/legal/legalindustry/your-website-is-satisfying-target-what-you-need-know-about-pixel-tracking--pracin-2026-04-13/"
+            }
+          ]
+        },
+        "financial": {
+          "tier": "active",
+          "why": "Financial and fintech sites face the same pixel mechanics, with added sensitivity around account, credit, and application events.",
+          "context": "The public 2026 theme is whether tracking events disclose customer activity to advertising partners without a matching notice and opt-out path.",
+          "sources": [
+            {
+              "name": "Reuters, April 13, 2026",
+              "url": "https://www.reuters.com/legal/legalindustry/your-website-is-satisfying-target-what-you-need-know-about-pixel-tracking--pracin-2026-04-13/"
+            },
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        },
+        "adtech": {
+          "tier": "elevated",
+          "why": "AdTech and media businesses sit in the middle of pixel flows: they supply the tags, receive the events, and often determine whether an opt-out actually stops sharing.",
+          "context": "CalPrivacy\u2019s 2026 orders describe cookie syncing among AdTech providers as a practice that can worsen consumer harm after an ignored opt-out.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        },
+        "saas": {
+          "tier": "high",
+          "why": "SaaS products that embed marketing tags on authenticated or marketing sites can leak account or usage events to advertising partners.",
+          "context": "The practical question is whether product analytics and advertising pixels are inventoried, contracted, and stopped when a user opts out.",
+          "sources": [
+            {
+              "name": "Reuters, April 13, 2026",
+              "url": "https://www.reuters.com/legal/legalindustry/your-website-is-satisfying-target-what-you-need-know-about-pixel-tracking--pracin-2026-04-13/"
+            }
+          ]
+        },
+        "mobility": {
+          "tier": "high",
+          "why": "Mobility and automotive sites combine location, account, and advertising events, which raises both pixel and sensitive-data questions.",
+          "context": "The October 2026 California AG rideshare resolution required risk assessments covering sale or sharing, sensitive personal information, and geolocation used for advertising.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        },
+        "education": {
+          "tier": "active",
+          "why": "Education and EdTech sites can expose student or parent browsing to advertising tags, which intersects with children\u2019s privacy duties.",
+          "context": "The public theme is tag governance on school-facing and youth-facing properties, not a published EdTech pixel census.",
+          "sources": [
+            {
+              "name": "FTC COPPA FAQs",
+              "url": "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions"
+            },
+            {
+              "name": "ICO Children\u2019s code strategy update, August 2026",
+              "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/children-s-code-strategy-progress-update-august-2026/"
+            }
+          ]
+        },
+        "telecom": {
+          "tier": "active",
+          "why": "Telecom and utility sites often run account portals plus marketing pixels, so authenticated and unauthenticated tracking need separate review.",
+          "context": "The same 2026 regulator tests used on other consumer sites apply: notice accuracy, cookie controls, and whether opt-outs stop third-party collection.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "opt-out-gpc",
+      "label": "Opt-out signals (GPC) & cookie consent",
+      "short": "GPC & cookies",
+      "category": "privacy-adtech",
+      "statutes": [
+        "CCPA / CPRA opt-out preference signals",
+        "California Opt Me Out Act (browser signals by January 1, 2027)",
+        "State comprehensive privacy laws requiring OOPS",
+        "GDPR / ePrivacy consent",
+        "UK PECR"
+      ],
+      "regulators": [
+        "CalPrivacy",
+        "California AG",
+        "Consortium of Privacy Regulators",
+        "State AGs",
+        "EU DPAs",
+        "ICO"
+      ],
+      "service": {
+        "href": "/privacy-checklist/",
+        "label": "Privacy readiness assessment"
+      },
+      "domiciles": {
+        "us-federal": {
+          "tier": "active",
+          "why": "There is no federal GPC statute, but FTC deception theories still reach cookie banners and privacy notices that do not match actual sharing.",
+          "context": "Federal attention in this theme is mainly Section 5 alignment between stated cookie choices and what tags actually do, alongside the state GPC wave.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        },
+        "california": {
+          "tier": "elevated",
+          "why": "California requires businesses to honor opt-out preference signals and is preparing for broader browser support in 2027.",
+          "context": "On December 9\u201310, 2026, CalPrivacy and the California AG announced a bipartisan investigative sweep of businesses that do not appear to process GPC and other opt-out preference signals. CalPrivacy has also said the California Opt Me Out Act requires browsers to offer these signals by January 1, 2027.",
+          "sources": [
+            {
+              "name": "CalPrivacy / California AG, December 2026 GPC sweep",
+              "url": "https://privacy.ca.gov/2026/12/calprivacy-nationwide-partners-announce-bipartisan-privacy-sweep-opt-out-preference-signals/"
+            },
+            {
+              "name": "California Attorney General, December 9, 2026",
+              "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-nationwide-partners-announce-bipartisan-privacy-sweep"
+            }
+          ]
+        },
+        "multistate": {
+          "tier": "elevated",
+          "why": "A growing set of state laws require businesses to honor opt-out preference signals, and regulators are coordinating sweeps.",
+          "context": "The December 2026 sweep includes California, Connecticut, Delaware, Maryland, Minnesota, New Jersey, New Hampshire, and Oregon. Minnesota\u2019s AG said businesses that do not appear to process opt-out requests will be contacted and expected to respond. The agencies have not published a target list.",
+          "sources": [
+            {
+              "name": "CalPrivacy / California AG, December 2026 GPC sweep",
+              "url": "https://privacy.ca.gov/2026/12/calprivacy-nationwide-partners-announce-bipartisan-privacy-sweep-opt-out-preference-signals/"
+            },
+            {
+              "name": "Minnesota Attorney General, December 10, 2026",
+              "url": "https://www.ag.state.mn.us/Office/Communications/2026/12/10_Data-Privacy.asp"
+            }
+          ]
+        },
+        "illinois": {
+          "tier": "emerging",
+          "why": "Illinois was not named in the December 2026 GPC sweep. Cookie and notice issues can still arise under consumer-fraud and sector laws.",
+          "context": "Illinois organizations selling or sharing personal information across state lines still need a working opt-out path for the states that do require GPC.",
+          "sources": [
+            {
+              "name": "CalPrivacy / California AG, December 2026 GPC sweep",
+              "url": "https://privacy.ca.gov/2026/12/calprivacy-nationwide-partners-announce-bipartisan-privacy-sweep-opt-out-preference-signals/"
+            }
+          ]
+        },
+        "eu": {
+          "tier": "high",
+          "why": "EU cookie consent and GDPR lawful-basis rules remain a standing supervisory theme for advertising and analytics tags.",
+          "context": "The EDPB\u2019s final 2026 legitimate-interests guidelines address marketing and cross-site behavioral tracking, which is the EU counterpart to the US opt-out debate.",
+          "sources": [
+            {
+              "name": "Ashurst / Perkins Coie, December 2026",
+              "url": "https://www.ashurstperkinscoie.com/en/insights/data-bytes-71-your-emea-data-privacy-update-for-december-2026/"
+            }
+          ]
+        },
+        "uk": {
+          "tier": "high",
+          "why": "UK PECR still requires a valid basis for non-essential cookies, and UK GDPR applies to personal data collected through those tools.",
+          "context": "UK programs should be able to show consent or another PECR exception, plus a working withdrawal path, for advertising and analytics cookies.",
+          "sources": [
+            {
+              "name": "ICO Children\u2019s code strategy update, August 2026",
+              "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/children-s-code-strategy-progress-update-august-2026/"
+            }
+          ]
+        }
+      },
+      "industries": {
+        "healthcare": {
+          "tier": "high",
+          "why": "Health sites often combine sensitive intake flows with advertising cookies, so a broken GPC or banner is both an opt-out and a sensitive-data problem.",
+          "context": "Public 2026 health-pixel complaints and state opt-out actions make cookie and signal handling a board-level control for consumer health sites.",
+          "sources": [
+            {
+              "name": "Utah Department of Commerce, July 29, 2026",
+              "url": "https://commerce.utah.gov/2026/07/29/utah-sues-hims-hers-for-charging-consumers-without-consent-and-sharing-their-private-health-data/"
+            },
+            {
+              "name": "CalPrivacy / California AG, December 2026 GPC sweep",
+              "url": "https://privacy.ca.gov/2026/12/calprivacy-nationwide-partners-announce-bipartisan-privacy-sweep-opt-out-preference-signals/"
+            }
+          ]
+        },
+        "retail": {
+          "tier": "elevated",
+          "why": "Retail sites are frequent targets of regulator website testing because advertising tags and loyalty programs create sale/share questions.",
+          "context": "The late-2026 state resolutions focused on whether GPC and cookie controls actually stopped third-party collection.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            },
+            {
+              "name": "CalPrivacy / California AG, December 2026 GPC sweep",
+              "url": "https://privacy.ca.gov/2026/12/calprivacy-nationwide-partners-announce-bipartisan-privacy-sweep-opt-out-preference-signals/"
+            }
+          ]
+        },
+        "financial": {
+          "tier": "high",
+          "why": "Financial sites need opt-out mechanics that work across brands, apps, and authenticated sessions.",
+          "context": "The 2026 vehicle-rental resolution is a public example of regulators testing multi-brand cookie interfaces and GPC handling.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        },
+        "adtech": {
+          "tier": "elevated",
+          "why": "AdTech vendors must be able to receive, honor, and pass through opt-out signals rather than relying on publisher banners alone.",
+          "context": "CalPrivacy\u2019s 2026 discussion of cookie syncing is a public warning that downstream AdTech collection can defeat a publisher\u2019s opt-out.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        },
+        "saas": {
+          "tier": "high",
+          "why": "SaaS marketing sites and in-product tags need the same GPC and cookie tests as consumer retail sites.",
+          "context": "The December 2026 sweep is aimed at businesses that do not appear to process opt-out preference signals, regardless of sector label.",
+          "sources": [
+            {
+              "name": "CalPrivacy / California AG, December 2026 GPC sweep",
+              "url": "https://privacy.ca.gov/2026/12/calprivacy-nationwide-partners-announce-bipartisan-privacy-sweep-opt-out-preference-signals/"
+            }
+          ]
+        },
+        "mobility": {
+          "tier": "elevated",
+          "why": "Mobility platforms often share account and location-adjacent data for advertising, so opt-outs must apply across services tied to the same consumer.",
+          "context": "The October 2026 California AG rideshare resolution alleged sale and sharing for cross-context behavioral advertising and incomplete opt-out application across services.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        },
+        "education": {
+          "tier": "active",
+          "why": "Education sites may have a smaller advertising footprint, but parent and student portals still need accurate cookie notices and working opt-outs where sale or sharing occurs.",
+          "context": "The public theme is operational testing of banners and signals, not a published education-sector sweep.",
+          "sources": [
+            {
+              "name": "CalPrivacy / California AG, December 2026 GPC sweep",
+              "url": "https://privacy.ca.gov/2026/12/calprivacy-nationwide-partners-announce-bipartisan-privacy-sweep-opt-out-preference-signals/"
+            }
+          ]
+        },
+        "telecom": {
+          "tier": "high",
+          "why": "Telecom and utility account sites often mix service cookies with advertising tags across multiple brands.",
+          "context": "Regulators in 2026 tested whether cookie windows and GPC handling actually stopped sharing, including on large consumer sites.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            },
+            {
+              "name": "CalPrivacy / California AG, December 2026 GPC sweep",
+              "url": "https://privacy.ca.gov/2026/12/calprivacy-nationwide-partners-announce-bipartisan-privacy-sweep-opt-out-preference-signals/"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ai-governance",
+      "label": "AI governance, training data & automated decisions",
+      "short": "AI & ADM",
+      "category": "ai-adm",
+      "statutes": [
+        "GDPR Articles 5, 6, 13\u201315, and 22",
+        "EU AI Act",
+        "UK GDPR and forthcoming ICO AI / ADM code",
+        "FTC Act Section 5",
+        "State privacy laws covering profiling and automated decisions"
+      ],
+      "regulators": [
+        "EDPB and EU DPAs",
+        "ICO",
+        "FTC",
+        "State AGs",
+        "CalPrivacy"
+      ],
+      "service": {
+        "href": "/services/ai-governance/",
+        "label": "AI Governance"
+      },
+      "domiciles": {
+        "us-federal": {
+          "tier": "high",
+          "why": "Federal attention is focused on deceptive AI claims, children\u2019s access to generative tools, and unfair or discriminatory automated decisions.",
+          "context": "The FTC\u2019s public AI and consumer-protection work treats undisclosed model use and mismatched product claims as Section 5 issues. This tracker records that supervisory theme without converting it into a case count.",
+          "sources": [
+            {
+              "name": "FTC COPPA FAQs",
+              "url": "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions"
+            }
+          ]
+        },
+        "california": {
+          "tier": "high",
+          "why": "California privacy rules on automated decision-making, sensitive data, and vendor use of personal information make AI inventories a live compliance topic.",
+          "context": "California organizations should be able to explain training sources, human review, and opt-out or access rights where profiling produces significant effects.",
+          "sources": [
+            {
+              "name": "CalPrivacy / California AG, December 2026 GPC sweep",
+              "url": "https://privacy.ca.gov/2026/12/calprivacy-nationwide-partners-announce-bipartisan-privacy-sweep-opt-out-preference-signals/"
+            }
+          ]
+        },
+        "multistate": {
+          "tier": "active",
+          "why": "Several state comprehensive privacy laws give consumers rights around profiling and solely automated decisions with legal or similarly significant effects.",
+          "context": "Multi-state programs need a single inventory of automated decisions and a state-by-state rights map rather than a California-only policy.",
+          "sources": [
+            {
+              "name": "Minnesota Attorney General, December 10, 2026",
+              "url": "https://www.ag.state.mn.us/Office/Communications/2026/12/10_Data-Privacy.asp"
+            }
+          ]
+        },
+        "illinois": {
+          "tier": "active",
+          "why": "Illinois AI risk often arrives through biometric, employment, and consumer-fraud theories rather than a single AI statute.",
+          "context": "Hiring, identity, and customer-analytics tools used in Illinois should be reviewed for notice, consent, and human-review design.",
+          "sources": [
+            {
+              "name": "Seventh Circuit BIPA opinion, April 1, 2026",
+              "url": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Path=Y2026%2FD04-01%2FC%3A25-2185%3AJ%3ABrennan%3Aaut%3AT%3AfnOp%3AN%3A3515976%3AS%3A0&Submit=Display"
+            }
+          ]
+        },
+        "eu": {
+          "tier": "elevated",
+          "why": "EU supervisors are coordinating 2027 scrutiny of automated decision-making in recruitment and continue to publish GDPR\u2013AI Act implementation guidance.",
+          "context": "On 11 November 2026 the EDPB selected automated decision-making in recruitment, including AI-driven screening, as its 2027 coordinated enforcement topic, focused on GDPR Article 22 and access rights. German DPAs also published an AI-Bridge view of GDPR and EU AI Act interplay in November 2026.",
+          "sources": [
+            {
+              "name": "IAPP, November 11, 2026",
+              "url": "https://iapp.org/news/a/edpb-puts-admt-based-recruitment-in-focus-under-coordinated-enforcement-framework"
+            },
+            {
+              "name": "Freshfields, November 2026",
+              "url": "https://www.freshfields.com/en/our-thinking/blogs/technology-quotient/building-the-ai-bridge-german-regulators-offer-an-early-view-on-theinterplay-102oewm"
+            }
+          ]
+        },
+        "uk": {
+          "tier": "high",
+          "why": "The ICO is supervising foundation-model developers and extending scrutiny to agentic AI and automated decision-making.",
+          "context": "On 8 October 2026 the ICO reported data-protection changes from ten foundation-model developers and launched a call for evidence on agentic AI. It also described a forthcoming statutory code on AI and automated decision-making.",
+          "sources": [
+            {
+              "name": "ICO, October 8, 2026",
+              "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/10/ico-secures-changes-from-leading-ai-developers-as-scrutiny-extends-to-ai-agents"
+            }
+          ]
+        }
+      },
+      "industries": {
+        "healthcare": {
+          "tier": "high",
+          "why": "Clinical and operational AI can involve sensitive data, training-set provenance, and decisions that affect care or coverage.",
+          "context": "The public theme is documentation of purpose, human review, and vendor terms, not a published healthcare AI case tally.",
+          "sources": [
+            {
+              "name": "ICO, October 8, 2026",
+              "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/10/ico-secures-changes-from-leading-ai-developers-as-scrutiny-extends-to-ai-agents"
+            },
+            {
+              "name": "IAPP, November 11, 2026",
+              "url": "https://iapp.org/news/a/edpb-puts-admt-based-recruitment-in-focus-under-coordinated-enforcement-framework"
+            }
+          ]
+        },
+        "retail": {
+          "tier": "active",
+          "why": "Retail AI often appears in personalization, fraud scoring, and customer-service bots, which can trigger profiling and notice duties.",
+          "context": "Retailers should know which models use personal data and whether a person can obtain a meaningful explanation.",
+          "sources": [
+            {
+              "name": "Ashurst / Perkins Coie, December 2026",
+              "url": "https://www.ashurstperkinscoie.com/en/insights/data-bytes-71-your-emea-data-privacy-update-for-december-2026/"
+            }
+          ]
+        },
+        "financial": {
+          "tier": "high",
+          "why": "Credit, fraud, and claims models are classic automated-decision settings with legal or similarly significant effects.",
+          "context": "Financial firms should map where a model effectively determines an outcome and what human review actually occurs.",
+          "sources": [
+            {
+              "name": "IAPP, November 11, 2026",
+              "url": "https://iapp.org/news/a/edpb-puts-admt-based-recruitment-in-focus-under-coordinated-enforcement-framework"
+            }
+          ]
+        },
+        "adtech": {
+          "tier": "high",
+          "why": "AdTech uses profiling and lookalike models that regulators already examine under sharing, consent, and legitimate-interests rules.",
+          "context": "The 2026 EDPB legitimate-interests guidelines specifically discuss marketing and cross-site behavioral tracking.",
+          "sources": [
+            {
+              "name": "Ashurst / Perkins Coie, December 2026",
+              "url": "https://www.ashurstperkinscoie.com/en/insights/data-bytes-71-your-emea-data-privacy-update-for-december-2026/"
+            }
+          ]
+        },
+        "saas": {
+          "tier": "elevated",
+          "why": "SaaS and AI platform companies train, fine-tune, or embed models and are the direct audience of foundation-model supervision.",
+          "context": "The ICO\u2019s October 2026 foundation-model report and agentic-AI call for evidence are current public markers for this industry.",
+          "sources": [
+            {
+              "name": "ICO, October 8, 2026",
+              "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/10/ico-secures-changes-from-leading-ai-developers-as-scrutiny-extends-to-ai-agents"
+            }
+          ]
+        },
+        "mobility": {
+          "tier": "active",
+          "why": "Mobility AI can combine location, safety, and pricing decisions, which raises both privacy and automated-decision questions.",
+          "context": "The public theme is inventory and human oversight of models that affect riders, drivers, or customers.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        },
+        "education": {
+          "tier": "high",
+          "why": "Education AI includes admissions, proctoring, and student-support tools, and intersects with children\u2019s privacy rules.",
+          "context": "Schools and EdTech vendors should document training data, age-appropriate design, and whether a tool makes a solely automated decision about a student.",
+          "sources": [
+            {
+              "name": "FTC COPPA FAQs",
+              "url": "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions"
+            },
+            {
+              "name": "ICO Children\u2019s code strategy update, August 2026",
+              "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/children-s-code-strategy-progress-update-august-2026/"
+            }
+          ]
+        },
+        "telecom": {
+          "tier": "active",
+          "why": "Telecom AI is commonly used in fraud, network operations, and customer care, where notice and vendor controls matter.",
+          "context": "The public theme is governance of models that use customer data, not a published telecom AI enforcement census.",
+          "sources": [
+            {
+              "name": "ICO, October 8, 2026",
+              "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/10/ico-secures-changes-from-leading-ai-developers-as-scrutiny-extends-to-ai-agents"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "data-brokers-health-location",
+      "label": "Data brokers, health & precise location",
+      "short": "Brokers, health, location",
+      "category": "privacy-adtech",
+      "statutes": [
+        "California Delete Act and data-broker registration",
+        "CCPA sensitive personal information rules",
+        "State consumer-health privacy laws",
+        "FTC Act Section 5 and Health Breach Notification Rule",
+        "GDPR special-category and location rules"
+      ],
+      "regulators": [
+        "CalPrivacy",
+        "FTC",
+        "State AGs",
+        "EU DPAs",
+        "ICO"
+      ],
+      "service": {
+        "href": "/services/data-discovery/",
+        "label": "Data Discovery & Mapping"
+      },
+      "domiciles": {
+        "us-federal": {
+          "tier": "high",
+          "why": "The FTC continues to treat undisclosed sharing of health and other sensitive consumer data as a deception and unfairness issue.",
+          "context": "The July 2026 Hims & Hers complaint alleges sharing of health information with advertising platforms. That filing is pending and is cited here as public enforcement context.",
+          "sources": [
+            {
+              "name": "FTC first amended complaint, Hims & Hers",
+              "url": "https://search.ftc.gov/system/files/ftc_gov/pdf/x260029himsamendedcomplaint.pdf"
+            },
+            {
+              "name": "Utah Department of Commerce, July 29, 2026",
+              "url": "https://commerce.utah.gov/2026/07/29/utah-sues-hims-hers-for-charging-consumers-without-consent-and-sharing-their-private-health-data/"
+            }
+          ]
+        },
+        "california": {
+          "tier": "elevated",
+          "why": "California is actively enforcing data-broker registration, Delete Act duties, and DROP deletion requests.",
+          "context": "In December 2026 CalPrivacy ordered AmeriList to exit the California market and required Spectrum Mailing Lists to pay a fine, register, and process DROP requests. Both matters involved unregistered broker activity, including lists tied to health or life events.",
+          "sources": [
+            {
+              "name": "CalPrivacy, December 15, 2026",
+              "url": "https://privacy.ca.gov/2026/12/calprivacy-continues-trend-of-strong-enforcement-against-data-brokers/"
+            }
+          ]
+        },
+        "multistate": {
+          "tier": "high",
+          "why": "State AGs and privacy agencies are coordinating on sensitive-data sales, health inferences, and location used for advertising.",
+          "context": "Oregon\u2019s Department of Justice worked with CalPrivacy on the AmeriList registration investigation, a public example of cross-state broker scrutiny.",
+          "sources": [
+            {
+              "name": "CalPrivacy, December 15, 2026",
+              "url": "https://privacy.ca.gov/2026/12/calprivacy-continues-trend-of-strong-enforcement-against-data-brokers/"
+            }
+          ]
+        },
+        "illinois": {
+          "tier": "active",
+          "why": "Illinois sensitive-data risk is concentrated in health, biometric, and location-adjacent consumer products.",
+          "context": "Illinois organizations that buy or sell inferred health or location lists should review broker status, contracts, and notice language.",
+          "sources": [
+            {
+              "name": "CalPrivacy, December 15, 2026",
+              "url": "https://privacy.ca.gov/2026/12/calprivacy-continues-trend-of-strong-enforcement-against-data-brokers/"
+            }
+          ]
+        },
+        "eu": {
+          "tier": "high",
+          "why": "Health and precise location data are high-risk under GDPR, especially when used for advertising or brokered resale.",
+          "context": "EU programs need a documented lawful basis, minimization, and vendor chain for any health or precise-location dataset.",
+          "sources": [
+            {
+              "name": "Ashurst / Perkins Coie, December 2026",
+              "url": "https://www.ashurstperkinscoie.com/en/insights/data-bytes-71-your-emea-data-privacy-update-for-december-2026/"
+            }
+          ]
+        },
+        "uk": {
+          "tier": "high",
+          "why": "The ICO has treated children\u2019s location sharing and health-adjacent platform data as priority design issues.",
+          "context": "The ICO\u2019s August 2026 children\u2019s code update describes work on Snapchat and Instagram location-sharing transparency and continued children\u2019s privacy supervision.",
+          "sources": [
+            {
+              "name": "ICO Children\u2019s code strategy update, August 2026",
+              "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/children-s-code-strategy-progress-update-august-2026/"
+            }
+          ]
+        }
+      },
+      "industries": {
+        "healthcare": {
+          "tier": "elevated",
+          "why": "Health data, including inferences from site visits or purchased lists, is a primary enforcement and litigation theme.",
+          "context": "CalPrivacy\u2019s December 2026 broker orders involved lists tied to ailments, and the Hims complaint alleges sharing of treatment-related events with advertisers.",
+          "sources": [
+            {
+              "name": "CalPrivacy, December 15, 2026",
+              "url": "https://privacy.ca.gov/2026/12/calprivacy-continues-trend-of-strong-enforcement-against-data-brokers/"
+            },
+            {
+              "name": "Utah Department of Commerce, July 29, 2026",
+              "url": "https://commerce.utah.gov/2026/07/29/utah-sues-hims-hers-for-charging-consumers-without-consent-and-sharing-their-private-health-data/"
+            }
+          ]
+        },
+        "retail": {
+          "tier": "high",
+          "why": "Retailers buy audience segments and share loyalty or purchase data that can become brokered or sensitive profiles.",
+          "context": "The public theme is knowing which lists and tags leave the retailer and whether a sale or share has been disclosed.",
+          "sources": [
+            {
+              "name": "CalPrivacy, December 15, 2026",
+              "url": "https://privacy.ca.gov/2026/12/calprivacy-continues-trend-of-strong-enforcement-against-data-brokers/"
+            },
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        },
+        "financial": {
+          "tier": "high",
+          "why": "Financial firms hold precise identity and transaction data that brokers and advertisers may seek to append or infer.",
+          "context": "The control question is vendor due diligence and whether sensitive attributes are used for marketing.",
+          "sources": [
+            {
+              "name": "CalPrivacy, December 15, 2026",
+              "url": "https://privacy.ca.gov/2026/12/calprivacy-continues-trend-of-strong-enforcement-against-data-brokers/"
+            }
+          ]
+        },
+        "adtech": {
+          "tier": "elevated",
+          "why": "AdTech businesses often meet data-broker definitions or receive brokered segments, including health and location inferences.",
+          "context": "California\u2019s Delete Act registration and DROP duties are current public enforcement priorities for this industry.",
+          "sources": [
+            {
+              "name": "CalPrivacy, December 15, 2026",
+              "url": "https://privacy.ca.gov/2026/12/calprivacy-continues-trend-of-strong-enforcement-against-data-brokers/"
+            }
+          ]
+        },
+        "saas": {
+          "tier": "active",
+          "why": "SaaS companies can become brokers or processors when they enrich customer records with third-party attributes.",
+          "context": "The public theme is mapping inbound enrichment data and outbound sharing, not a SaaS-specific broker census.",
+          "sources": [
+            {
+              "name": "CalPrivacy, December 15, 2026",
+              "url": "https://privacy.ca.gov/2026/12/calprivacy-continues-trend-of-strong-enforcement-against-data-brokers/"
+            }
+          ]
+        },
+        "mobility": {
+          "tier": "elevated",
+          "why": "Precise location is core to mobility products and is treated as sensitive in several US state laws and under GDPR.",
+          "context": "The 2026 California rideshare resolution required risk assessments covering geolocation used for advertising.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        },
+        "education": {
+          "tier": "active",
+          "why": "Education products can collect location or wellness-adjacent data from students and families.",
+          "context": "The ICO\u2019s 2026 children\u2019s work on location-sharing transparency is a public marker for youth-facing services.",
+          "sources": [
+            {
+              "name": "ICO Children\u2019s code strategy update, August 2026",
+              "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/children-s-code-strategy-progress-update-august-2026/"
+            }
+          ]
+        },
+        "telecom": {
+          "tier": "high",
+          "why": "Telecom and utility companies hold location, household, and account data that can be sensitive or broker-adjacent.",
+          "context": "The public theme is inventory, retention, and vendor sharing of location and household attributes.",
+          "sources": [
+            {
+              "name": "CalPrivacy, December 15, 2026",
+              "url": "https://privacy.ca.gov/2026/12/calprivacy-continues-trend-of-strong-enforcement-against-data-brokers/"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "biometrics",
+      "label": "Biometrics (BIPA, CUBI & state laws)",
+      "short": "Biometrics",
+      "category": "privacy-adtech",
+      "statutes": [
+        "Illinois Biometric Information Privacy Act (BIPA)",
+        "Texas Capture or Use of Biometric Identifier Act (CUBI)",
+        "Washington biometric statute",
+        "State comprehensive privacy laws treating biometrics as sensitive",
+        "GDPR special-category biometric data"
+      ],
+      "regulators": [
+        "Illinois plaintiffs and courts",
+        "Texas AG",
+        "State AGs",
+        "EU DPAs",
+        "ICO"
+      ],
+      "service": {
+        "href": "/services/privacy-assessments/",
+        "label": "Privacy Assessments & Compliance"
+      },
+      "domiciles": {
+        "us-federal": {
+          "tier": "active",
+          "why": "There is no comprehensive federal biometric privacy statute, but FTC deception theories and sector rules still reach biometric claims and security failures.",
+          "context": "Federal exposure is usually about what a company said it would do with face, voice, or fingerprint data, plus vendor security.",
+          "sources": [
+            {
+              "name": "FTC COPPA FAQs",
+              "url": "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions"
+            }
+          ]
+        },
+        "california": {
+          "tier": "active",
+          "why": "California treats biometric information as sensitive personal information under the CCPA and has separate constitutional and unfair-competition theories.",
+          "context": "California biometric programs need notice, purpose limits, and vendor controls even without a BIPA-style private damages statute.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        },
+        "multistate": {
+          "tier": "high",
+          "why": "Texas CUBI is enforced by the attorney general, and other states treat biometrics as sensitive data under comprehensive privacy laws.",
+          "context": "Multi-state biometric programs should not assume Illinois is the only relevant jurisdiction. Texas CUBI remains an AG-enforced statute covering commercial capture of biometric identifiers.",
+          "sources": [
+            {
+              "name": "Seventh Circuit BIPA opinion, April 1, 2026",
+              "url": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Path=Y2026%2FD04-01%2FC%3A25-2185%3AJ%3ABrennan%3Aaut%3AT%3AfnOp%3AN%3A3515976%3AS%3A0&Submit=Display"
+            }
+          ]
+        },
+        "illinois": {
+          "tier": "elevated",
+          "why": "Illinois BIPA remains the leading private biometric statute, with 2026 appellate attention on how the 2024 damages amendment applies.",
+          "context": "On April 1, 2026, the Seventh Circuit held that the 2024 BIPA damages amendment applies retroactively in the federal cases before it, limiting recovery to a single per-person amount for repeated collections by the same method. Notice, consent, retention, and disclosure duties remain in force.",
+          "sources": [
+            {
+              "name": "Seventh Circuit BIPA opinion, April 1, 2026",
+              "url": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Path=Y2026%2FD04-01%2FC%3A25-2185%3AJ%3ABrennan%3Aaut%3AT%3AfnOp%3AN%3A3515976%3AS%3A0&Submit=Display"
+            }
+          ]
+        },
+        "eu": {
+          "tier": "high",
+          "why": "Biometric data used to uniquely identify a person is special-category data under GDPR and needs a specific Article 9 condition.",
+          "context": "EU biometric deployments, including workplace and customer identity tools, need a DPIA and a documented Article 9 basis.",
+          "sources": [
+            {
+              "name": "IAPP, November 11, 2026",
+              "url": "https://iapp.org/news/a/edpb-puts-admt-based-recruitment-in-focus-under-coordinated-enforcement-framework"
+            }
+          ]
+        },
+        "uk": {
+          "tier": "high",
+          "why": "UK GDPR likewise treats biometric identification data as special-category data, and the ICO maintains an AI and biometrics strategy.",
+          "context": "The ICO\u2019s 2026 AI supervision sits alongside biometric duties for services that identify people by face, voice, or similar traits.",
+          "sources": [
+            {
+              "name": "ICO, October 8, 2026",
+              "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/10/ico-secures-changes-from-leading-ai-developers-as-scrutiny-extends-to-ai-agents"
+            }
+          ]
+        }
+      },
+      "industries": {
+        "healthcare": {
+          "tier": "high",
+          "why": "Healthcare uses biometrics for identity, timekeeping, and patient matching, often involving employees and patients.",
+          "context": "The public theme is notice, consent, retention, and vendor control of biometric templates.",
+          "sources": [
+            {
+              "name": "Seventh Circuit BIPA opinion, April 1, 2026",
+              "url": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Path=Y2026%2FD04-01%2FC%3A25-2185%3AJ%3ABrennan%3Aaut%3AT%3AfnOp%3AN%3A3515976%3AS%3A0&Submit=Display"
+            }
+          ]
+        },
+        "retail": {
+          "tier": "active",
+          "why": "Retail biometric use includes loss-prevention cameras, payment, and workforce time clocks.",
+          "context": "Retailers operating in Illinois or Texas need a jurisdiction-specific biometric notice and retention schedule.",
+          "sources": [
+            {
+              "name": "Seventh Circuit BIPA opinion, April 1, 2026",
+              "url": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Path=Y2026%2FD04-01%2FC%3A25-2185%3AJ%3ABrennan%3Aaut%3AT%3AfnOp%3AN%3A3515976%3AS%3A0&Submit=Display"
+            }
+          ]
+        },
+        "financial": {
+          "tier": "high",
+          "why": "Financial services use voice and face biometrics for authentication, which can create both privacy and security duties.",
+          "context": "The public theme is whether biometric authentication is disclosed, limited, and secured.",
+          "sources": [
+            {
+              "name": "Seventh Circuit BIPA opinion, April 1, 2026",
+              "url": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Path=Y2026%2FD04-01%2FC%3A25-2185%3AJ%3ABrennan%3Aaut%3AT%3AfnOp%3AN%3A3515976%3AS%3A0&Submit=Display"
+            }
+          ]
+        },
+        "adtech": {
+          "tier": "emerging",
+          "why": "AdTech biometric use is less common than cookie profiling, but face or voice features in creative or measurement tools still need review.",
+          "context": "This cell is Emerging because public 2026 biometric enforcement is concentrated in identity, employment, and platform products rather than core ad serving.",
+          "sources": [
+            {
+              "name": "Seventh Circuit BIPA opinion, April 1, 2026",
+              "url": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Path=Y2026%2FD04-01%2FC%3A25-2185%3AJ%3ABrennan%3Aaut%3AT%3AfnOp%3AN%3A3515976%3AS%3A0&Submit=Display"
+            }
+          ]
+        },
+        "saas": {
+          "tier": "high",
+          "why": "SaaS identity, HR, and proctoring products often process biometric templates for many customers at once.",
+          "context": "Vendors should be able to show where templates are stored, how long they are kept, and which customers are controllers.",
+          "sources": [
+            {
+              "name": "Seventh Circuit BIPA opinion, April 1, 2026",
+              "url": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Path=Y2026%2FD04-01%2FC%3A25-2185%3AJ%3ABrennan%3Aaut%3AT%3AfnOp%3AN%3A3515976%3AS%3A0&Submit=Display"
+            },
+            {
+              "name": "ICO, October 8, 2026",
+              "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/10/ico-secures-changes-from-leading-ai-developers-as-scrutiny-extends-to-ai-agents"
+            }
+          ]
+        },
+        "mobility": {
+          "tier": "high",
+          "why": "Mobility and automotive products increasingly use driver or rider face and voice features.",
+          "context": "The public theme is consent and retention for in-cabin or app-based biometric features.",
+          "sources": [
+            {
+              "name": "Seventh Circuit BIPA opinion, April 1, 2026",
+              "url": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Path=Y2026%2FD04-01%2FC%3A25-2185%3AJ%3ABrennan%3Aaut%3AT%3AfnOp%3AN%3A3515976%3AS%3A0&Submit=Display"
+            }
+          ]
+        },
+        "education": {
+          "tier": "high",
+          "why": "Education biometrics appear in campus access, cafeteria payment, and remote proctoring.",
+          "context": "Schools and EdTech vendors should treat student biometric data as high-risk and age-sensitive.",
+          "sources": [
+            {
+              "name": "Seventh Circuit BIPA opinion, April 1, 2026",
+              "url": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Path=Y2026%2FD04-01%2FC%3A25-2185%3AJ%3ABrennan%3Aaut%3AT%3AfnOp%3AN%3A3515976%3AS%3A0&Submit=Display"
+            },
+            {
+              "name": "ICO Children\u2019s code strategy update, August 2026",
+              "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/children-s-code-strategy-progress-update-august-2026/"
+            }
+          ]
+        },
+        "telecom": {
+          "tier": "active",
+          "why": "Telecom biometric use is often workforce timekeeping or customer authentication.",
+          "context": "The public theme is the same BIPA/CUBI notice and retention discipline applied to other employers and consumer services.",
+          "sources": [
+            {
+              "name": "Seventh Circuit BIPA opinion, April 1, 2026",
+              "url": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Path=Y2026%2FD04-01%2FC%3A25-2185%3AJ%3ABrennan%3Aaut%3AT%3AfnOp%3AN%3A3515976%3AS%3A0&Submit=Display"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "children-teens",
+      "label": "Children\u2019s & teen privacy",
+      "short": "Children & teens",
+      "category": "ftc-consumer",
+      "statutes": [
+        "COPPA and the amended COPPA Rule",
+        "State age-appropriate design and teen privacy laws",
+        "UK Age Appropriate Design Code",
+        "GDPR Article 8",
+        "UK Online Safety Act proposals affecting under-16 access"
+      ],
+      "regulators": [
+        "FTC",
+        "State AGs",
+        "ICO",
+        "EU DPAs",
+        "Ofcom"
+      ],
+      "service": {
+        "href": "/services/privacy-by-design/",
+        "label": "Privacy by Design"
+      },
+      "domiciles": {
+        "us-federal": {
+          "tier": "elevated",
+          "why": "COPPA remains the core federal children\u2019s privacy regime, and the amended Rule\u2019s 2026 compliance date raised the operating bar.",
+          "context": "The FTC states that the COPPA Rule was amended on April 22, 2025. Commissioner remarks published with that rulemaking said that in April 2026 operators would need retention schedules, separate parental consent for certain third-party disclosures, and enhanced security. This tracker does not convert those duties into a penalty total.",
+          "sources": [
+            {
+              "name": "FTC COPPA FAQs",
+              "url": "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions"
+            },
+            {
+              "name": "Federal Register, April 22, 2025 COPPA amendments",
+              "url": "https://www.federalregister.gov/documents/2025/04/22/2025-05904/childrens-online-privacy-protection-rule"
+            }
+          ]
+        },
+        "california": {
+          "tier": "high",
+          "why": "California combines CCPA minor provisions with age-appropriate design expectations for services likely to be accessed by children.",
+          "context": "California youth-facing products need default privacy settings, age assurance where required, and advertising limits that match the product\u2019s audience.",
+          "sources": [
+            {
+              "name": "CalPrivacy / California AG, December 2026 GPC sweep",
+              "url": "https://privacy.ca.gov/2026/12/calprivacy-nationwide-partners-announce-bipartisan-privacy-sweep-opt-out-preference-signals/"
+            }
+          ]
+        },
+        "multistate": {
+          "tier": "high",
+          "why": "Several states have enacted or are enforcing teen privacy and age-appropriate design laws alongside COPPA.",
+          "context": "Multi-state youth products need a single design standard that can satisfy the strictest applicable state rule.",
+          "sources": [
+            {
+              "name": "Minnesota Attorney General, December 10, 2026",
+              "url": "https://www.ag.state.mn.us/Office/Communications/2026/12/10_Data-Privacy.asp"
+            }
+          ]
+        },
+        "illinois": {
+          "tier": "active",
+          "why": "Illinois children\u2019s risk often appears through COPPA, biometric rules, and education privacy rather than a single teen code.",
+          "context": "Illinois schools and youth apps should review biometric and student-data vendors together with COPPA duties.",
+          "sources": [
+            {
+              "name": "Seventh Circuit BIPA opinion, April 1, 2026",
+              "url": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Path=Y2026%2FD04-01%2FC%3A25-2185%3AJ%3ABrennan%3Aaut%3AT%3AfnOp%3AN%3A3515976%3AS%3A0&Submit=Display"
+            },
+            {
+              "name": "FTC COPPA FAQs",
+              "url": "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions"
+            }
+          ]
+        },
+        "eu": {
+          "tier": "high",
+          "why": "GDPR Article 8 and national age thresholds govern children\u2019s consent, and EU regulators treat children\u2019s data as a high-protection category.",
+          "context": "EU youth services need age-appropriate notices and a documented basis for any profiling or advertising.",
+          "sources": [
+            {
+              "name": "Ashurst / Perkins Coie, December 2026",
+              "url": "https://www.ashurstperkinscoie.com/en/insights/data-bytes-71-your-emea-data-privacy-update-for-december-2026/"
+            }
+          ]
+        },
+        "uk": {
+          "tier": "elevated",
+          "why": "The ICO\u2019s Children\u2019s code strategy remains a live supervisory program for social, video, and gaming services.",
+          "context": "In its August 2026 update, the ICO reported fines against Reddit and MediaLab/Imgur for unlawful use of children\u2019s personal information, age-assurance commitments, and a review of children\u2019s privacy in mobile games.",
+          "sources": [
+            {
+              "name": "ICO Children\u2019s code strategy update, August 2026",
+              "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/children-s-code-strategy-progress-update-august-2026/"
+            }
+          ]
+        }
+      },
+      "industries": {
+        "healthcare": {
+          "tier": "high",
+          "why": "Pediatric and family health services can collect children\u2019s data directly or through parents\u2019 accounts.",
+          "context": "The public theme is parental notice, consent, and limits on advertising use of youth health data.",
+          "sources": [
+            {
+              "name": "FTC COPPA FAQs",
+              "url": "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions"
+            },
+            {
+              "name": "Utah Department of Commerce, July 29, 2026",
+              "url": "https://commerce.utah.gov/2026/07/29/utah-sues-hims-hers-for-charging-consumers-without-consent-and-sharing-their-private-health-data/"
+            }
+          ]
+        },
+        "retail": {
+          "tier": "active",
+          "why": "Retail and toy or youth apparel sites can be child-directed or mixed-audience, which changes COPPA analysis.",
+          "context": "Retailers should know whether a site is directed to children and whether advertising tags fire for known minors.",
+          "sources": [
+            {
+              "name": "FTC COPPA FAQs",
+              "url": "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions"
+            }
+          ]
+        },
+        "financial": {
+          "tier": "active",
+          "why": "Youth accounts, prepaid products, and family banking features can bring COPPA or state minor rules into financial onboarding.",
+          "context": "The public theme is age gates, parental controls, and limits on secondary use.",
+          "sources": [
+            {
+              "name": "FTC COPPA FAQs",
+              "url": "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions"
+            }
+          ]
+        },
+        "adtech": {
+          "tier": "high",
+          "why": "Advertising technology applied to child or teen audiences is a standing COPPA, state, and UK Children\u2019s code issue.",
+          "context": "The amended COPPA Rule\u2019s separate-consent concept for third-party disclosures is a current federal marker for this industry.",
+          "sources": [
+            {
+              "name": "FTC COPPA FAQs",
+              "url": "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions"
+            },
+            {
+              "name": "Federal Register, April 22, 2025 COPPA amendments",
+              "url": "https://www.federalregister.gov/documents/2025/04/22/2025-05904/childrens-online-privacy-protection-rule"
+            }
+          ]
+        },
+        "saas": {
+          "tier": "high",
+          "why": "Consumer apps and AI assistants can reach children even when the product is marketed more broadly.",
+          "context": "SaaS teams should document audience, age assurance, and whether model features are on by default for minors.",
+          "sources": [
+            {
+              "name": "FTC COPPA FAQs",
+              "url": "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions"
+            },
+            {
+              "name": "ICO, October 8, 2026",
+              "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/10/ico-secures-changes-from-leading-ai-developers-as-scrutiny-extends-to-ai-agents"
+            }
+          ]
+        },
+        "mobility": {
+          "tier": "emerging",
+          "why": "Mobility services are usually adult-account products, but family profiles and teen riders still need age-aware design.",
+          "context": "This cell is Emerging relative to social, gaming, and education products.",
+          "sources": [
+            {
+              "name": "FTC COPPA FAQs",
+              "url": "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions"
+            }
+          ]
+        },
+        "education": {
+          "tier": "elevated",
+          "why": "Education and EdTech services are built around children and teens, so COPPA, FERPA-adjacent duties, and state student-privacy laws converge.",
+          "context": "The public theme is vendor contracts, advertising limits, and age-appropriate defaults on school and consumer EdTech products.",
+          "sources": [
+            {
+              "name": "FTC COPPA FAQs",
+              "url": "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions"
+            },
+            {
+              "name": "ICO Children\u2019s code strategy update, August 2026",
+              "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/children-s-code-strategy-progress-update-august-2026/"
+            }
+          ]
+        },
+        "telecom": {
+          "tier": "active",
+          "why": "Family mobile plans and youth devices can involve children\u2019s location and account data.",
+          "context": "Telecom providers should review parental controls and whether youth location data is used beyond service delivery.",
+          "sources": [
+            {
+              "name": "ICO Children\u2019s code strategy update, August 2026",
+              "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/children-s-code-strategy-progress-update-august-2026/"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dark-patterns",
+      "label": "Dark patterns & deceptive disclosures",
+      "short": "Dark patterns",
+      "category": "ftc-consumer",
+      "statutes": [
+        "FTC Act Section 5",
+        "CCPA / state UDAP laws",
+        "State comprehensive privacy laws requiring clear opt-out methods",
+        "GDPR transparency and fairness principles",
+        "UK GDPR and consumer-protection rules"
+      ],
+      "regulators": [
+        "FTC",
+        "State AGs",
+        "CalPrivacy",
+        "EU DPAs",
+        "ICO"
+      ],
+      "service": {
+        "href": "/services/privacy-by-design/",
+        "label": "Privacy by Design"
+      },
+      "domiciles": {
+        "us-federal": {
+          "tier": "elevated",
+          "why": "The FTC continues to treat interfaces that obscure privacy choices or contradict product claims as deception or unfairness.",
+          "context": "Public 2026 complaints, including the Hims & Hers filing, allege that privacy promises did not match actual sharing. Those allegations are pending and are cited as theme context only.",
+          "sources": [
+            {
+              "name": "FTC first amended complaint, Hims & Hers",
+              "url": "https://search.ftc.gov/system/files/ftc_gov/pdf/x260029himsamendedcomplaint.pdf"
+            }
+          ]
+        },
+        "california": {
+          "tier": "high",
+          "why": "California regulators are sanctioning confusing cookie windows, missing opt-out links, and notices that deny sharing while tags share identifiers.",
+          "context": "The late-2026 CalPrivacy and California AG resolutions describe cookie interfaces that reverted to advertising defaults and privacy policies that did not match live sharing.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        },
+        "multistate": {
+          "tier": "high",
+          "why": "State privacy laws require frictionless opt-outs, and AGs are treating email-verification hurdles and buried notices as violations.",
+          "context": "The November 2026 Minnesota and CalPrivacy powersports matter alleged that opt-out requests were conditioned on email verification.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        },
+        "illinois": {
+          "tier": "active",
+          "why": "Illinois consumer-fraud law can reach deceptive privacy interfaces even without a comprehensive privacy statute.",
+          "context": "Illinois consumer sites should still avoid asymmetric cookie choices and notices that overstate privacy protections.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        },
+        "eu": {
+          "tier": "high",
+          "why": "GDPR fairness and transparency rules, plus ePrivacy consent, make dark-pattern cookie and account interfaces a supervisory issue.",
+          "context": "EU programs should be able to show that refusing tracking is as easy as accepting it.",
+          "sources": [
+            {
+              "name": "Ashurst / Perkins Coie, December 2026",
+              "url": "https://www.ashurstperkinscoie.com/en/insights/data-bytes-71-your-emea-data-privacy-update-for-december-2026/"
+            }
+          ]
+        },
+        "uk": {
+          "tier": "high",
+          "why": "UK GDPR fairness and the Children\u2019s code\u2019s high-privacy defaults make manipulative consent design a live ICO theme.",
+          "context": "The ICO\u2019s children\u2019s work emphasizes default settings and clear information, which is the UK counterpart to dark-pattern scrutiny.",
+          "sources": [
+            {
+              "name": "ICO Children\u2019s code strategy update, August 2026",
+              "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/children-s-code-strategy-progress-update-august-2026/"
+            }
+          ]
+        }
+      },
+      "industries": {
+        "healthcare": {
+          "tier": "high",
+          "why": "Health sites that promise privacy while sending intake events to advertisers present a classic deception pattern.",
+          "context": "The Hims complaint alleges that privacy representations did not match pixel and list sharing. The case is pending.",
+          "sources": [
+            {
+              "name": "Utah Department of Commerce, July 29, 2026",
+              "url": "https://commerce.utah.gov/2026/07/29/utah-sues-hims-hers-for-charging-consumers-without-consent-and-sharing-their-private-health-data/"
+            },
+            {
+              "name": "FTC first amended complaint, Hims & Hers",
+              "url": "https://search.ftc.gov/system/files/ftc_gov/pdf/x260029himsamendedcomplaint.pdf"
+            }
+          ]
+        },
+        "retail": {
+          "tier": "high",
+          "why": "Retail cookie banners and account flows are frequent settings for asymmetric choices and pre-toggled advertising.",
+          "context": "The 2026 vehicle-rental resolution described cookie windows that appeared off but reverted if the user closed them without saving.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        },
+        "financial": {
+          "tier": "active",
+          "why": "Financial onboarding and consent screens can bury sharing choices or make cancellation harder than signup.",
+          "context": "The public theme is parity between the privacy notice and the live interface.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        },
+        "adtech": {
+          "tier": "high",
+          "why": "AdTech consent strings and vendor interfaces can obscure whether a user actually refused sale or sharing.",
+          "context": "Publishers and AdTech vendors share responsibility for whether a banner\u2019s labels match downstream collection.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        },
+        "saas": {
+          "tier": "high",
+          "why": "SaaS trials, default-on AI features, and upgrade flows can hide data uses behind incomplete notices.",
+          "context": "The public theme is default settings and whether users can find and change privacy choices.",
+          "sources": [
+            {
+              "name": "ICO, October 8, 2026",
+              "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/10/ico-secures-changes-from-leading-ai-developers-as-scrutiny-extends-to-ai-agents"
+            }
+          ]
+        },
+        "mobility": {
+          "tier": "high",
+          "why": "Mobility apps often combine location permissions, marketing consent, and account-wide sharing.",
+          "context": "The 2026 rideshare resolution is a public example of regulators examining notice and opt-out design on a mobility platform.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        },
+        "education": {
+          "tier": "active",
+          "why": "Education products should not nudge children or parents into broader sharing than the service requires.",
+          "context": "The Children\u2019s code\u2019s high-privacy defaults are the clearest public design marker for youth interfaces.",
+          "sources": [
+            {
+              "name": "ICO Children\u2019s code strategy update, August 2026",
+              "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/children-s-code-strategy-progress-update-august-2026/"
+            }
+          ]
+        },
+        "telecom": {
+          "tier": "active",
+          "why": "Telecom account and upgrade flows can bundle marketing consent with service changes.",
+          "context": "The public theme is clear, unbundled privacy choices on account portals.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "vendor-breach",
+      "label": "Vendor & breach security failures",
+      "short": "Vendors & breaches",
+      "category": "ftc-consumer",
+      "statutes": [
+        "FTC Act Section 5 and Safeguards Rule",
+        "State breach-notification and reasonable-security laws",
+        "CCPA private right of action for certain breaches",
+        "HIPAA Security Rule where applicable",
+        "GDPR Articles 32\u201334",
+        "UK GDPR security and breach duties"
+      ],
+      "regulators": [
+        "FTC",
+        "State AGs",
+        "HHS OCR",
+        "EU DPAs",
+        "ICO"
+      ],
+      "service": {
+        "href": "/services/third-party-risk/",
+        "label": "Third-Party Risk Management"
+      },
+      "domiciles": {
+        "us-federal": {
+          "tier": "high",
+          "why": "Federal breach and vendor-security exposure runs through FTC reasonableness theories, the Safeguards Rule, and sector regulators.",
+          "context": "The public theme is whether security promises, vendor oversight, and incident notice match the sensitivity of the data. This tracker does not publish a breach count.",
+          "sources": [
+            {
+              "name": "FTC first amended complaint, Hims & Hers",
+              "url": "https://search.ftc.gov/system/files/ftc_gov/pdf/x260029himsamendedcomplaint.pdf"
+            }
+          ]
+        },
+        "california": {
+          "tier": "high",
+          "why": "California combines breach notification, CCPA reasonable-security expectations, and vendor-contract duties.",
+          "context": "California organizations should be able to show vendor diligence and a tested incident path, including for advertising and analytics providers.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        },
+        "multistate": {
+          "tier": "high",
+          "why": "Every state has a breach-notification law, and AGs regularly coordinate on multi-state incidents.",
+          "context": "Multi-state incident response needs a 50-state notice matrix and vendor contracts that require timely notice to the customer.",
+          "sources": [
+            {
+              "name": "Minnesota Attorney General, December 10, 2026",
+              "url": "https://www.ag.state.mn.us/Office/Communications/2026/12/10_Data-Privacy.asp"
+            }
+          ]
+        },
+        "illinois": {
+          "tier": "active",
+          "why": "Illinois breach notice and biometric retention failures often travel together when a vendor holds templates or credentials.",
+          "context": "Illinois programs should include biometric and consumer data in the same vendor-incident playbook.",
+          "sources": [
+            {
+              "name": "Seventh Circuit BIPA opinion, April 1, 2026",
+              "url": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Path=Y2026%2FD04-01%2FC%3A25-2185%3AJ%3ABrennan%3Aaut%3AT%3AfnOp%3AN%3A3515976%3AS%3A0&Submit=Display"
+            }
+          ]
+        },
+        "eu": {
+          "tier": "high",
+          "why": "GDPR requires appropriate security, processor contracts, and 72-hour supervisory notice for qualifying breaches.",
+          "context": "EU vendor failures are assessed against Articles 28 and 32\u201334, including whether the controller supervised the processor.",
+          "sources": [
+            {
+              "name": "Freshfields, November 2026",
+              "url": "https://www.freshfields.com/en/our-thinking/blogs/technology-quotient/building-the-ai-bridge-german-regulators-offer-an-early-view-on-theinterplay-102oewm"
+            }
+          ]
+        },
+        "uk": {
+          "tier": "high",
+          "why": "UK GDPR imposes equivalent security, processor, and breach-notification duties, supervised by the ICO.",
+          "context": "The ICO\u2019s 2026 AI and children\u2019s work both assume organizations can evidence safeguards and vendor oversight.",
+          "sources": [
+            {
+              "name": "ICO, October 8, 2026",
+              "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/10/ico-secures-changes-from-leading-ai-developers-as-scrutiny-extends-to-ai-agents"
+            },
+            {
+              "name": "ICO Children\u2019s code strategy update, August 2026",
+              "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/children-s-code-strategy-progress-update-august-2026/"
+            }
+          ]
+        }
+      },
+      "industries": {
+        "healthcare": {
+          "tier": "high",
+          "why": "Healthcare vendors and tracking partners can create both HIPAA and consumer-privacy incident duties.",
+          "context": "The public theme is vendor inventories that include pixels, intake tools, and billing processors.",
+          "sources": [
+            {
+              "name": "Utah Department of Commerce, July 29, 2026",
+              "url": "https://commerce.utah.gov/2026/07/29/utah-sues-hims-hers-for-charging-consumers-without-consent-and-sharing-their-private-health-data/"
+            }
+          ]
+        },
+        "retail": {
+          "tier": "high",
+          "why": "Retail breaches often involve payment, loyalty, or e-commerce vendors and can trigger multi-state notice.",
+          "context": "Retailers should test whether cookie and payment vendors can notify them quickly enough to meet state clocks.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        },
+        "financial": {
+          "tier": "elevated",
+          "why": "Financial institutions face GLBA Safeguards expectations plus state notice laws and heightened customer harm.",
+          "context": "The public theme is vendor oversight for service providers that touch customer financial data.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        },
+        "adtech": {
+          "tier": "high",
+          "why": "AdTech vendors sit on large event streams and can expand a publisher\u2019s incident if tags or syncs leak data.",
+          "context": "CalPrivacy\u2019s 2026 cookie-sync discussion is a public reminder that downstream vendors can defeat upstream controls.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        },
+        "saas": {
+          "tier": "high",
+          "why": "SaaS providers are often the processor or vendor whose incident becomes many customers\u2019 incident.",
+          "context": "The public theme is contractual notice, subprocessors, and evidence of security testing.",
+          "sources": [
+            {
+              "name": "ICO, October 8, 2026",
+              "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/10/ico-secures-changes-from-leading-ai-developers-as-scrutiny-extends-to-ai-agents"
+            }
+          ]
+        },
+        "mobility": {
+          "tier": "high",
+          "why": "Mobility platforms hold location and identity data across apps, drivers, and advertising partners.",
+          "context": "The public theme is vendor mapping for location and payment processors.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        },
+        "education": {
+          "tier": "high",
+          "why": "School and EdTech vendor incidents can expose student records and trigger specialized notice duties.",
+          "context": "Districts should keep a current vendor list and incident contacts for classroom and assessment tools.",
+          "sources": [
+            {
+              "name": "ICO Children\u2019s code strategy update, August 2026",
+              "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/children-s-code-strategy-progress-update-august-2026/"
+            }
+          ]
+        },
+        "telecom": {
+          "tier": "high",
+          "why": "Telecom and utility incidents can involve customer identity, location, and account credentials at large scale.",
+          "context": "The public theme is tested incident response and vendor notice for customer-data systems.",
+          "sources": [
+            {
+              "name": "Paul Hastings, December 17, 2026",
+              "url": "https://www.paulhastings.com/thought-leadership/state-regulators-intensify-privacy-enforcement-four-recent-resolutions-target-opt-out-mechanics"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
